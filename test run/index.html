@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F1 Grid 2026</title>
+    <meta
+      name="description"
+      content="Explore the current Formula 1 teams and drivers on a bold, responsive fan site."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Sora:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">F1</span>
+            <span class="brand-copy">Grid Guide</span>
+          </div>
+          <div class="nav-links">
+            <div class="site-nav">
+              <a class="nav-item is-current" href="index.html">Home</a>
+              <a class="nav-item" href="teams.html">Teams</a>
+              <a class="nav-item" href="drivers.html">Drivers</a>
+              <a class="nav-item" href="standings.html">Standings</a>
+              <a class="nav-item" href="calendar.html">Calendar</a>
+            </div>
+          </div>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">2026 Formula 1 season</p>
+          <h1>Every team. Every driver. One quick grid view.</h1>
+          <p class="hero-text">
+            A clean fan-made roster page for the full 2026 F1 lineup, with all 11 teams,
+            22 drivers, and a fast way to jump between them.
+          </p>
+
+          <div class="hero-stats">
+            <article>
+              <strong id="team-count">11</strong>
+              <span>Teams</span>
+            </article>
+            <article>
+              <strong id="driver-count">22</strong>
+              <span>Drivers</span>
+            </article>
+            <article>
+              <strong>2026</strong>
+              <span>Season</span>
+            </article>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="controls" aria-label="Filters">
+          <label class="search">
+            <span>Search teams or drivers</span>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Try Ferrari, Hamilton, Williams..."
+              autocomplete="off"
+            />
+          </label>
+
+          <div class="view-toggles" role="tablist" aria-label="Grid views">
+            <button class="toggle is-active" data-filter="all" type="button">All</button>
+            <button class="toggle" data-filter="front-runners" type="button">Front Runners</button>
+            <button class="toggle" data-filter="iconic" type="button">Iconic Teams</button>
+            <button class="toggle" data-filter="new-era" type="button">New Era</button>
+          </div>
+        </section>
+
+        <section class="grid-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Team roster</p>
+              <h2>Current grid lineup</h2>
+            </div>
+            <p id="results-copy" class="results-copy">Showing all teams</p>
+          </div>
+
+          <div id="team-grid" class="team-grid" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Data source:
+          <a href="https://www.formula1.com/en/teams" target="_blank" rel="noreferrer">Formula1.com Teams</a>
+          and
+          <a href="https://www.formula1.com/en/drivers" target="_blank" rel="noreferrer">Formula1.com Drivers</a>.
+        </p>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
